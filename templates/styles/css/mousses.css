@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-size: 15px;
+    font-family: 'Open Sans';
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    background-color: #F0F8FF;
+}
+
+.cabecalho {
+    background-color: #493657;
+    color: #C9ADA1;
+}
+
+.cabecalho_menu {
+    text-decoration: none;
+    padding: 10px;
+    justify-content: center;
+    gap: 30px;
+    display: flex;
+}
+
+.cabecalho_titulo {
+    font-size: 36px;
+    text-align: center;
+    padding: 10px;
+    font-family: 'Open Sans';
+}  
+
+.cabecalho_menu_link {
+    font-size: 18px;
+    font-family: 'Open Sans';
+    color: #C9ADA1;
+    text-decoration: none;
+}
+
+.cabecalho_menu_link:hover {
+    color: #FFFFFF; 
+    text-decoration: none;
+}
+
+.principal_titulo{
+    color: #493657;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    font-family: 'Open Sans';
+}
+
+.principal_escolha {
+    display: flex;
+    margin-top: 55px;
+    width: 100%;
+    gap: 10px;
+    height: 50vh;
+    padding: 20px;
+    box-sizing: border-box;
+    justify-content: center;
+}
+
+.principal_escolha_mousse_maracuja {
+    flex: 1;                     
+    display: flex;              
+    align-items: center;         
+    justify-content: center;     
+    font-size: 24px;             
+    color: white;
+    border-radius: 20px;                
+    text-decoration: none;       
+    background-size: cover;
+    background-position: center; 
+    transition: 0.3s;    
+    background-image: url('/templates/assets/mousse-maracuja.jpg');
+}
+
+.principal_escolha_mousse_limao {
+    flex: 1;                     
+    display: flex;              
+    align-items: center;         
+    justify-content: center;     
+    font-size: 24px;             
+    color: white;
+    border-radius: 20px;                                
+    text-decoration: none;       
+    background-size: cover; 
+    background-position: center; 
+    transition: 0.3s;
+    background-image: url('/templates/assets/mousse-limao.jpg');
+
+}
+
+.principal_escolha_mousse_limao:hover, .principal_escolha_mousse_maracuja:hover {
+    opacity: 70%;
+
+}
+
+
+.rodape {
+    padding: 10px;
+    font-family: 'Open Sans';
+    font-size: 18px;
+    background-color: #493657;
+    color: #C9ADA1;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+}

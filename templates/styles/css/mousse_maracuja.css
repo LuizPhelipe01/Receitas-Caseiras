@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-size: 15px;
+    font-family: 'Open Sans';
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    background-color: #F0F8FF;
+}
+
+.cabecalho {
+    background-color: #493657;
+    color: #C9ADA1;
+}
+
+.cabecalho_menu {
+    text-decoration: none;
+    padding: 10px;
+    justify-content: center;
+    gap: 30px;
+    display: flex;
+}
+
+.cabecalho_titulo {
+    font-size: 36px;
+    text-align: center;
+    padding: 10px;
+    font-family: 'Open Sans';
+}  
+
+.cabecalho_menu_link {
+    font-size: 18px;
+    font-family: 'Open Sans';
+    color: #C9ADA1;
+    text-decoration: none;
+}
+
+.cabecalho_menu_link:hover {
+    color: #FFFFFF; 
+    text-decoration: none;
+}
+
+
+.rodape {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-family: 'Open Sans';
+    font-size: 18px;
+    background-color: #493657;
+    color: #C9ADA1;
+    position:relative;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+}
