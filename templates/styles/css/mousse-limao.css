@@ -1,19 +1,32 @@
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 
-
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-body{
+body {
     font-size: 15px;
-    font-family: 'Open Sans';
+    font-family: 'Open Sans', sans-serif;
     width: 100%;
-    height: 100%;
-    box-sizing: border-box;
+    min-height: 100vh;
     background-color: #F0F8FF;
-    overflow: hidden;
+}
+
+body::-webkit-scrollbar {
+    width: 13px;
+    background: #F0F8FF;
+}
+
+body::-webkit-scrollbar-thumb {
+    background: #493657;
+    border-radius: 8px;
+}
+
+body::-webkit-scrollbar-track {
+    background: #C9ADA1;
+    border-radius: 8px;
 }
 
 .cabecalho {
@@ -22,7 +35,6 @@ body{
 }
 
 .cabecalho_menu {
-    text-decoration: none;
     padding: 10px;
     justify-content: center;
     gap: 30px;
@@ -33,30 +45,90 @@ body{
     font-size: 36px;
     text-align: center;
     padding: 10px;
-    font-family: 'Open Sans';
+    font-family: 'Open Sans', sans-serif;
 }  
 
 .cabecalho_menu_link {
     font-size: 18px;
-    font-family: 'Open Sans';
     color: #C9ADA1;
     text-decoration: none;
+    transition: color 0.2s;
 }
 
 .cabecalho_menu_link:hover {
     color: #FFFFFF; 
-    text-decoration: none;
+}
+
+.principal {
+    max-width: 1100px;
+    margin: 40px auto 40px auto; 
+    padding: 24px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(73, 54, 87, 0.08);
+}
+
+.principal_titulo {
+    font-size: 2.2rem;
+    color: #3e3e3e;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.principal_imagem {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.principal_imagem_img {
+    width: 320px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px black;
+}
+
+.principal_conteudo {
+    margin-top: 16px;
+}
+
+.principal_conteudo_subtitulo {
+    font-size: 1.3rem;
+    color: #493657;
+    margin-bottom: 10px;
+    margin-top: 18px;
+}
+
+.principal_conteudo_lista {
+    margin-left: 24px;
+    margin-bottom: 16px;
+    color: #333;
+    font-size: 1rem;
+}
+
+.principal_conteudo_texto {
+    margin-top: 18px;
+    font-size: 1rem;
+    color: #555;
+    background: #e6f7ee;
+    padding: 12px;
+    border-radius: 8px;
 }
 
 .rodape {
     padding: 10px;
-    font-family: 'Open Sans';
     font-size: 18px;
     background-color: #493657;
     color: #C9ADA1;
-    position: fixed;
-    left: 0;
-    bottom: 0;
     width: 100%;
     text-align: center;
+    margin-top: 40px;
+    position: static; 
+    z-index: 10;
+}
+
+/* Ajuste para cabeçalho e rodapé não ficarem escondidos */
+.cabecalho,
+.rodape {
+    padding-right: 14px; /* Espaço para a barra de rolagem */
 }
